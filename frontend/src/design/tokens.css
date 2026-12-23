@@ -1,0 +1,8 @@
+@import "tailwindcss";
+:root{color-scheme:light;--nav:#1F2326;--bg:#F6F2EB;--surface:#FCFAF6;--ink:#25282B;--muted:#62615D;--rule:#DDD6CA;--copper:#A55A32;--on-copper:#fff;--sage:#4C664F;--terra:#A94432}
+:root[data-theme=dark]{color-scheme:dark;--nav:#121517;--bg:#1A1D1F;--surface:#222628;--ink:#ECE7DF;--muted:#A8A49C;--rule:#393E41;--copper:#D48A5F;--on-copper:#1A1D1F;--sage:#93B097;--terra:#E58672}
+@theme inline{--color-nav:var(--nav);--color-bg:var(--bg);--color-surface:var(--surface);--color-ink:var(--ink);--color-muted:var(--muted);--color-rule:var(--rule);--color-copper:var(--copper);--color-on-copper:var(--on-copper);--color-sage:var(--sage);--color-terra:var(--terra);--font-heading:Manrope,system-ui,sans-serif;--font-sans:Inter,system-ui,sans-serif;--font-mono:"IBM Plex Mono",ui-monospace,monospace}
+body{@apply bg-bg text-ink font-sans text-sm antialiased}
+h1,h2,h3{@apply font-heading font-semibold}
+:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}

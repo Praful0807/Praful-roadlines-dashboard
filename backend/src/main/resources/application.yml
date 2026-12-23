@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/roadlines}
+    username: ${DB_USER:roadlines}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 3
+  flyway:
+    default-schema: analytics
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  mvc:
+    problemdetails:
+      enabled: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+server:
+  port: ${PORT:8080}
